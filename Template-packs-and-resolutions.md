@@ -1,6 +1,6 @@
-﻿# Template packs and resolutions
+# Template packs and resolutions
 
-Language: [简体中文](./Home) · [English](./Home_EN) · [日本語](./ホーム)
+Language: [简体中文](./首页) · [English](./Home_EN) · [日本語](./ホーム)
 
 ## The aim junction
 

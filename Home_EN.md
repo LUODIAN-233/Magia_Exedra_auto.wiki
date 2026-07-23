@@ -1,8 +1,8 @@
-﻿# Magia Exedra Auto Bot Wiki
+# Magia Exedra Auto Bot Wiki
 
 Documentation for the image-recognition-based **Magia Exedra** Windows automation tool.
 
-Language: [简体中文](./Home) · [English](./Home_EN) · [日本語](./ホーム)
+Language: [简体中文](./首页) · [English](./Home_EN) · [日本語](./ホーム)
 
 ## Documentation Index
 
@@ -30,4 +30,4 @@ Both modes support a configurable stamina-potion count and support English/Japan
 - For template issues, read [Template packs and resolutions](./Template-packs-and-resolutions)
 - For releasing a new version, read [Automatic updates and releases](./Automatic-updates-and-releases)
 
-> This page is an AI translation and may contain ambiguities or inaccuracies. For authoritative content, refer to the [简体中文 Wiki](./Home).
+> This page is an AI translation and may contain ambiguities or inaccuracies. For authoritative content, refer to the [简体中文 Wiki](./首页).
